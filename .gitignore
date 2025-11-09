@@ -1,0 +1,5 @@
+venv/
+test_encrypt.py
+sample.txt
+sample.txt.enc 
+sample.txt.recovered
